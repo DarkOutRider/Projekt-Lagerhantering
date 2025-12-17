@@ -4,7 +4,7 @@ import locale
 
 
 '''
-FILNAMN.PY: Data om godis
+FILNAMN.PY: Lagerhantering om godis
 
 __author__  = "Ludvig Hellström"
 __version__ = "1.0.0"
@@ -28,8 +28,8 @@ def format_currency(value):
 
 def view_inventory(products):
     # skapa sidhuvudet av tabellen:
-    header = f"{'#':<6} {'NAMN':<24} {'BESKRIVNING':<50} {'PRIS':<14} {'KVANTITET':<10}"
-    separator = "-" * 110           #linje
+    header = f"{'#':<6} {'NAMN':<24} {'BESKRIVNING':<50} {'PRIS':<14} {'KVANTITET':<10}" #Det här är meningar/titlar och nummrerna är mellanrummet mellan orden
+    separator = "-" * 108           #linje
 
     # rader för varje produkt:
     rows = []
@@ -141,9 +141,9 @@ def select_product(products):
 
 while True:
 
-    print("------------------------------------------------------------------------------------------------------")
-    print("Godis lagret            V = visa, L = lägg till, R = ta bort, C = ändra")
-    print("------------------------------------------------------------------------------------------------------")
+    print("------------------------------------------------------------------------------------------------------------")
+    print("Godis lagret                                                 V = visa, L = lägg till, R = ta bort, C = ändra")
+    print("------------------------------------------------------------------------------------------------------------")
     print(view_inventory(products))
     option = (input("vad vill du göra? "))
     
